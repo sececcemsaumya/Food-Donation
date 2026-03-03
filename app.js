@@ -13,7 +13,7 @@ app.use(cors());
 //app.use(cors());
 //mongodb://localhost:27017/foodDonation
 
-mongoose.connect("mongodb+srv://saumya:saumya2005@cluster0.ii2ki.mongodb.net/foodDonation")
+mongoose.connect("mongodb+srv://saumya262005_db_user:saumya2005@food-donation.mnktdbn.mongodb.net/food-donation")
   .then(() => console.log("Connected to the database"))
   .catch((err) => console.log("Failed to connect to the database", err));
 
