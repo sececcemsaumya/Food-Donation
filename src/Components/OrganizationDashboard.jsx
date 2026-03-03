@@ -9,7 +9,7 @@ const OrganizationDashboard = () => {
   const [selectedContact, setSelectedContact] = useState(null);
 
   useEffect(() => {   
-    axios.get("https://food-donation-3-322o.onrender.com/donations")
+    axios.get("https://food-donation-backend-tion.onrender.com/donations")
       .then(response => {
         setDonationHistory(response.data);
         setFilteredDonations(response.data); 

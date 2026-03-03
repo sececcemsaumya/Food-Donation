@@ -20,7 +20,7 @@ const OrganizationLogin = () => {
 
     try {  
       
-      const response = await axios.post("https://food-donation-3-322o.onrender.com/orglogin", {
+      const response = await axios.post("https://food-donation-backend-tion.onrender.com/orglogin", {
         name,
         email,
         password,

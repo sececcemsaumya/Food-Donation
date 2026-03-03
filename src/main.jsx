@@ -17,8 +17,8 @@ import OrganizationDashboard from './Components/OrganizationDashboard.jsx'
 createRoot(document.getElementById('root')).render(
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<HeroSection/>}/>
-        <Route path ="/signin" element={<SignIn/>}/>
+                <Route path="/" element={<HeroSection/>}/>
+<Route path ="/signin" element={<SignIn/>}/>
         <Route path = "/orglogin" element={<OrganizationLogin/>}/>
         <Route path = "/signup" element={<SignUp/>}/>
         <Route path = "/orgreg" element={<OrgRegistration/>}/>

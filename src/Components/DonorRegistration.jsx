@@ -27,7 +27,7 @@ const DonorRegistration = () => {
 
     try {  
    
-      const response = await axios.post("https://food-donation-3-322o.onrender.com/donorsignup", {
+      const response = await axios.post("https://food-donation-backend-tion.onrender.com/donorsignup", {
         name,
         email,
         phoneNumber,
